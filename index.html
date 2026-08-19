@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product management</title>
+    <!-- css link -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Product Management System</h1>
+        <!-- statistics -->
+         <div class="stats">
+            <div class="stat-box">
+                <h3>Total products</h3>
+                <p id="total-products">0</p>
+            </div>
+            <div class="stat-box">
+                <h3>Total price</h3>
+                <p id="total-price">0</p>
+            </div>
+         </div>
+         <!-- search -->
+          <div class="search-section">
+            <input type="text" id="search-input" placeholder="Search product by name...">
+            <button id="search-btn">Search</button>
+          </div>
+          <!-- Category buttons -->
+           <div class="button">
+            <button id="show-all">Show all</button>
+            <button id="electronics">Electronics</button>
+            <button id="fashion">Fashions</button>
+            <button id="education">Educations</button>
+           </div>
+           <!-- price button -->
+            <div class="button">
+                <button id="low-price">Price below 2000</button>
+                <button id="high-price">Price 2000+ </button>
+                <button id="sort-low">Low to High</button>
+                <button id="sort-high">High to Low</button>
+            </div>
+            <!-- Find product -->
+             <div class="find-section">
+                <input type="number" id="product-id" placeholder="Enter product id">
+                <button id="find-btn">Find Product</button>
+                <div id="find-result"> </div>
+             </div>
+             <!-- Product container -->
+              <div id="product-container" class="product-container"> 
+
+              </div>
+    </div>
+    <script src="script.js"> </script>
+    
+</body>
+</html>
